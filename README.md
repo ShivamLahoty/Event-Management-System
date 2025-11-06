@@ -2,22 +2,6 @@
 
 A full-stack web application for managing events, allowing users to create, browse, and register for events. Built with **React**, **Node.js/Express**, and **MySQL**.
 
-## 📋 Table of Contents
-
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Running the Application](#running-the-application)
-- [API Endpoints](#api-endpoints)
-- [Database Schema](#database-schema)
-- [User Roles](#user-roles)
-- [Screenshots](#screenshots)
-- [Contributing](#contributing)
-- [License](#license)
-
 ## ✨ Features
 
 ### User Features
